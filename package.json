@@ -1,11 +1,10 @@
 {
-  "name": "FakerSSH",
-  "version": "0.0.0",
-  "description": "",
+  "name": "fake-ssh-decoy",
+  "version": "1.0.0",
+  "description": "Fake SSH decoy that answers port scanners on port 22 with a bogus OpenSSH banner",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "author": "",
-  "license": "BSD"
+  "private": true
 }
